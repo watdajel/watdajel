@@ -1,6 +1,6 @@
 ---
 title: About
-tag_nl: Over Watdajel!!!
+tag_nl: Over Watdajel
 tag_en: ""
 title_nl: Welkom bij Watdajel Workspaces.
 title_en: ""
