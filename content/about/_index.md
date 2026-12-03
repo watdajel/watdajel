@@ -2,7 +2,7 @@
 title: About
 tag_nl: Over Watdajel
 tag_en: ""
-title_nl: Welkom bij Watdajel Workspaces!!!!!!!!
+title_nl: Welkom bij Watdajel Workspaces.
 title_en: ""
 sub_nl: >-
   Hier geloven we dat de omgeving waarin je werkt, een wereld van verschil
