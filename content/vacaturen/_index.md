@@ -2,7 +2,7 @@
 title: Vacaturen
 tag_nl: Vacatures
 tag_en: Vacancies
-title_nl: "Stage: Coördinatie, Communicatie & Events"
+title_nl: "Stage: Coördinatie, Communicatie & Bijeenkomsten"
 title_en: "Internship: Coordination, Communication & Events"
 period_label_nl: Periode
 period_label_en: Period
@@ -28,13 +28,13 @@ body_nl: |-
 
   Onze Co-Working Broedplaats, gelegen in het hart van Utrecht, is een plek voor experiment, samenwerking en groei. Hier komt een diverse community samen om te werken, te creëren en te inspireren.
 
-  Om de verdere ontwikkeling van onze activiteiten te versterken, zoeken wij een stagiair Coördinator Communicatie & Events die de organisatie helpt professionaliseren en laten groeien.
+  Om de verdere ontwikkeling van onze activiteiten te versterken, zoeken wij een stagiair Coördinator Communicatie & Bijeenkomsten die de organisatie helpt professionaliseren en laten groeien.
 
   ## Wat ga je doen?
 
   Tijdens deze stage werk je mee aan de organisatie en zichtbaarheid van Watdajel. Je ondersteunt ons team bij communicatie en bijeenkomsten én krijgt de ruimte om een eigen activiteit of programma te ontwikkelen binnen onze co-working broedplaats.
 
-  Je werkt nauw samen met de Coördinator Communicatie & Events en bent actief betrokken bij alles wat speelt binnen onze community – van dagelijkse communicatie tot publieksactiviteiten.
+  Je werkt nauw samen met de Coördinator Communicatie & Bijeenkomsten en bent actief betrokken bij alles wat speelt binnen onze community – van dagelijkse communicatie tot publieksactiviteiten.
 
   ### Jouw taken (vaste basis)
 
@@ -42,11 +42,11 @@ body_nl: |-
   * Communicatie met externe organisaties en makers
   * Meewerken aan marketing en communicatie (social media, nieuwsbrieven, promotie)
   * Voorbereiden van planningen, draaiboeken en producties
-  * Begeleiden van bezoekers tijdens events
+  * Begeleiden van bezoekers tijdens bijeenkomsten
 
   ### Jouw eigen project
 
-  Naast je vaste taken krijg je de verantwoordelijkheid voor één eigen event of initiatief:
+  Naast je vaste taken krijg je de verantwoordelijkheid voor één eigen werkbijeenkomst of initiatief:
 
   * Conceptontwikkeling
   * Betrekken van creatieve ondernemers uit de broedplaats
