@@ -7,6 +7,7 @@
       <a href="/steenweg/" class="n-link">Steenweg</a>
       {{ if eq (lower (printf "%v" .Site.Home.Params.show_solutions)) "true" }}<a href="/#workspaces" class="n-link" data-t="navWork">{{ .Site.Home.Params.nav_work_nl }}</a>{{ end }}
       <a href="/about/" class="n-link" data-t="navAbout">{{ .Site.Home.Params.nav_about_nl }}</a>
+      <a href="/vacaturen/" class="n-link" data-t="navVac">Vacatures</a>
       <a href="/#contact" class="n-link" data-t="navContact">{{ .Site.Home.Params.nav_contact_nl }}</a>
       <button class="n-lang" id="langBtn" onclick="toggleLang()">EN</button>
       <a href="/steenweg/" class="n-cta" data-t="navCta">{{ .Site.Home.Params.nav_cta_nl }}</a>
@@ -21,6 +22,7 @@
   <a href="/steenweg/" onclick="closeMM()">Steenweg</a>
   {{ if eq (lower (printf "%v" .Site.Home.Params.show_solutions)) "true" }}<a href="/#workspaces" onclick="closeMM()" data-t="navWork">{{ .Site.Home.Params.nav_work_nl }}</a>{{ end }}
   <a href="/about/" onclick="closeMM()" data-t="navAbout">{{ .Site.Home.Params.nav_about_nl }}</a>
+  <a href="/vacaturen/" onclick="closeMM()" data-t="navVac">Vacatures</a>
   <a href="/#contact" onclick="closeMM()" data-t="navContact">{{ .Site.Home.Params.nav_contact_nl }}</a>
   <button class="mm-lang" onclick="toggleLang();closeMM()" data-t="langSwitch">{{ .Site.Home.Params.lang_switch_nl }}</button>
   <a href="/steenweg/" class="mm-cta"><span data-t="navCta">{{ .Site.Home.Params.nav_cta_nl }}</span> →</a>

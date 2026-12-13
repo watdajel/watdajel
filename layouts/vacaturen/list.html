@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="nl">
+{{ partial "head.html" (dict "title" "Vacaturen — Watdajel" "description" .Params.title_nl "ogDescription" .Params.title_en "ctx" .) }}
+<body>
+
+<style>
+/* ── VACATUREN PAGE (vc-) ── */
+.vc-header{background:var(--white);padding:160px 48px 70px}
+.vc-meta{max-width:820px;margin:40px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+.vc-meta-item{padding:20px 12px;background:var(--warm);border-radius:12px}
+.vc-meta-l{font-family:var(--sans);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:3px;color:var(--forest);margin-bottom:8px}
+.vc-meta-v{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--charcoal);line-height:1.25}
+.vc-body{padding:80px 48px 100px;background:var(--warm)}
+.vc-body-in{max-width:760px;margin:0 auto;font-family:var(--sans);font-size:17px;line-height:1.8;color:var(--g600)}
+.vc-body-in h2{font-family:var(--serif);font-size:clamp(26px,3vw,34px);font-weight:600;font-style:italic;color:var(--charcoal);line-height:1.2;letter-spacing:-.02em;margin:56px 0 20px}
+.vc-body-in h2:first-child{margin-top:0}
+.vc-body-in h3{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--charcoal);margin:32px 0 12px}
+.vc-body-in p{margin-bottom:20px}
+.vc-body-in ul{margin:0 0 24px 22px}
+.vc-body-in li{margin-bottom:8px}
+.vc-cta{padding:100px 48px;background:var(--white);text-align:center}
+.vc-cta-in{max-width:680px;margin:0 auto}
+.vc-cta-t{font-family:var(--serif);font-size:clamp(28px,3.5vw,40px);font-weight:600;color:var(--charcoal);line-height:1.25;letter-spacing:-.02em;margin-bottom:16px}
+.vc-cta-text{font-family:var(--sans);font-size:16px;line-height:1.75;color:var(--g600);margin-bottom:32px}
+/* taal: alleen de gekozen taal tonen */
+html[lang="en"] .vc-nl,html:not([lang="en"]) .vc-en{display:none}
+@media(max-width:700px){
+  .vc-header,.vc-body,.vc-cta{padding-left:24px;padding-right:24px}
+  .vc-meta{grid-template-columns:1fr}
+}
+</style>
+
+{{ partial "nav.html" . }}
+
+<!-- HEADER -->
+<section class="vc-header">
+  <div class="intro-in">
+    <div class="stw-tag"><span class="vc-nl">{{ .Params.tag_nl }}</span><span class="vc-en">{{ .Params.tag_en }}</span></div>
+    <h1 class="stw-headline"><span class="vc-nl">{{ .Params.title_nl }}</span><span class="vc-en">{{ .Params.title_en }}</span></h1>
+  </div>
+  <div class="vc-meta">
+    <div class="vc-meta-item">
+      <div class="vc-meta-l"><span class="vc-nl">{{ .Params.period_label_nl }}</span><span class="vc-en">{{ .Params.period_label_en }}</span></div>
+      <div class="vc-meta-v"><span class="vc-nl">{{ .Params.period_nl }}</span><span class="vc-en">{{ .Params.period_en }}</span></div>
+    </div>
+    <div class="vc-meta-item">
+      <div class="vc-meta-l"><span class="vc-nl">{{ .Params.hours_label_nl }}</span><span class="vc-en">{{ .Params.hours_label_en }}</span></div>
+      <div class="vc-meta-v"><span class="vc-nl">{{ .Params.hours_nl }}</span><span class="vc-en">{{ .Params.hours_en }}</span></div>
+    </div>
+    <div class="vc-meta-item">
+      <div class="vc-meta-l"><span class="vc-nl">{{ .Params.comp_label_nl }}</span><span class="vc-en">{{ .Params.comp_label_en }}</span></div>
+      <div class="vc-meta-v"><span class="vc-nl">{{ .Params.comp_nl }}</span><span class="vc-en">{{ .Params.comp_en }}</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BODY -->
+<section class="vc-body">
+  <div class="vc-body-in vc-nl">{{ .Params.body_nl | markdownify }}</div>
+  <div class="vc-body-in vc-en">{{ .Params.body_en | markdownify }}</div>
+</section>
+
+<!-- CTA -->
+<section class="vc-cta">
+  <div class="vc-cta-in">
+    <h2 class="vc-cta-t"><span class="vc-nl">{{ .Params.cta_title_nl }}</span><span class="vc-en">{{ .Params.cta_title_en }}</span></h2>
+    <p class="vc-cta-text"><span class="vc-nl">{{ .Params.cta_text_nl }}</span><span class="vc-en">{{ .Params.cta_text_en }}</span></p>
+    <a href="mailto:info@watdajel.com?subject=Stage%20Co%C3%B6rdinatie%2C%20Communicatie%20%26%20Events" class="stw-btn"><span class="vc-nl">{{ .Params.cta_btn_nl }}</span><span class="vc-en">{{ .Params.cta_btn_en }}</span></a>
+  </div>
+</section>
+
+{{ partial "footer.html" . }}
+
+{{ partial "script.html" . }}
+</body>
+</html>

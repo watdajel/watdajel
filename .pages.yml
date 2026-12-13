@@ -175,3 +175,34 @@ content:
       - { name: text_en, label: "Paragraph 1 (EN)", type: text }
       - { name: text2_nl, label: "Paragraph 2 (NL)", type: text }
       - { name: text2_en, label: "Paragraph 2 (EN)", type: text }
+
+  - name: vacaturen
+    label: Vacatures page
+    type: file
+    path: content/vacaturen/_index.md
+    format: yaml-frontmatter
+    fields:
+      - { name: tag_nl, label: "Header · Label (NL)", type: string }
+      - { name: tag_en, label: "Header · Label (EN)", type: string }
+      - { name: title_nl, label: "Header · Title (NL)", type: string }
+      - { name: title_en, label: "Header · Title (EN)", type: string }
+      - { name: period_label_nl, label: "Info · Period label (NL)", type: string }
+      - { name: period_label_en, label: "Info · Period label (EN)", type: string }
+      - { name: period_nl, label: "Info · Period (NL)", type: string }
+      - { name: period_en, label: "Info · Period (EN)", type: string }
+      - { name: hours_label_nl, label: "Info · Hours label (NL)", type: string }
+      - { name: hours_label_en, label: "Info · Hours label (EN)", type: string }
+      - { name: hours_nl, label: "Info · Hours (NL)", type: string }
+      - { name: hours_en, label: "Info · Hours (EN)", type: string }
+      - { name: comp_label_nl, label: "Info · Compensation label (NL)", type: string }
+      - { name: comp_label_en, label: "Info · Compensation label (EN)", type: string }
+      - { name: comp_nl, label: "Info · Compensation (NL)", type: string }
+      - { name: comp_en, label: "Info · Compensation (EN)", type: string }
+      - { name: body_nl, label: "Vacancy text (NL)", type: rich-text, options: { format: markdown } }
+      - { name: body_en, label: "Vacancy text (EN)", type: rich-text, options: { format: markdown } }
+      - { name: cta_title_nl, label: "Apply · Title (NL)", type: string }
+      - { name: cta_title_en, label: "Apply · Title (EN)", type: string }
+      - { name: cta_text_nl, label: "Apply · Text (NL)", type: text }
+      - { name: cta_text_en, label: "Apply · Text (EN)", type: text }
+      - { name: cta_btn_nl, label: "Apply · Button (NL)", type: string }
+      - { name: cta_btn_en, label: "Apply · Button (EN)", type: string }

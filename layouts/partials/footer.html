@@ -20,6 +20,7 @@
         <li><a href="/steenweg/">Steenweg</a></li>
         {{ if eq (lower (printf "%v" .Site.Home.Params.show_solutions)) "true" }}<li><a href="/#workspaces" data-t="navWork">{{ .Site.Home.Params.nav_work_nl }}</a></li>{{ end }}
         <li><a href="/about/" data-t="navAbout">{{ .Site.Home.Params.nav_about_nl }}</a></li>
+        <li><a href="/vacaturen/" data-t="navVac">Vacatures</a></li>
         <li><a href="/#contact" data-t="navContact">{{ .Site.Home.Params.nav_contact_nl }}</a></li>
       </ul>
     </div>
