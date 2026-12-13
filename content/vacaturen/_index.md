@@ -21,7 +21,7 @@ comp_en: Yes
 body_nl: |-
   ## Over Watdajel
 
-  Watdajel is een bruisende en innovatieve organisatie met een sterke focus op kunst, cultuur, ondernemerschap en duurzaamheid. Onze roots liggen in de kunst- en cultuursector, waarin we al jaren succesvol evenementen organiseren die het culturele aanbod in de stad hebben versterkt en verrijkt.
+  Watdajel is een bruisende en innovatieve organisatie met een sterke focus op kunst, cultuur, ondernemerschap en duurzaamheid. Onze roots liggen in de kunst- en cultuursector, waarin we al jaren succesvol bijeenkomsten organiseren die het culturele aanbod in de stad hebben versterkt en verrijkt.
 
   In deze nieuwe fase bouwen we voort op die ervaring door cultuur te verbinden met ondernemerschap. Dat doen we door:
 
@@ -40,7 +40,7 @@ body_nl: |-
 
   ### Jouw taken (vaste basis)
 
-  * Ondersteunen bij de coördinatie van evenementen, verhuur en bijeenkomsten
+  * Ondersteunen bij de coördinatie van verhuur en bijeenkomsten
   * Communicatie met externe organisaties en makers
   * Meewerken aan marketing en communicatie (social media, nieuwsbrieven, promotie)
   * Voorbereiden van planningen, draaiboeken en producties
