@@ -184,8 +184,10 @@ content:
     fields:
       - { name: tag_nl, label: "Header · Label (NL)", type: string }
       - { name: tag_en, label: "Header · Label (EN)", type: string }
-      - { name: title_nl, label: "Header · Title (NL)", type: string }
-      - { name: title_en, label: "Header · Title (EN)", type: string }
+      - { name: kicker_nl, label: "Header · Main title (NL)", type: string }
+      - { name: kicker_en, label: "Header · Main title (EN)", type: string }
+      - { name: title_nl, label: "Header · Subtitle (NL)", type: string }
+      - { name: title_en, label: "Header · Subtitle (EN)", type: string }
       - { name: period_label_nl, label: "Info · Period label (NL)", type: string }
       - { name: period_label_en, label: "Info · Period label (EN)", type: string }
       - { name: period_nl, label: "Info · Period (NL)", type: string }

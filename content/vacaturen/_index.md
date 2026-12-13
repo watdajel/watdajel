@@ -2,6 +2,8 @@
 title: Vacaturen
 tag_nl: Vacatures
 tag_en: Vacancies
+kicker_nl: "Watdajel Stage Co-working / Broedplaats"
+kicker_en: "Watdajel Internship Co-working / Incubator"
 title_nl: "Stage: Coördinatie, Communicatie & Bijeenkomsten"
 title_en: "Internship: Coordination, Communication & Events"
 period_label_nl: Periode

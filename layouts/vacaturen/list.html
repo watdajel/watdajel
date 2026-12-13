@@ -6,6 +6,8 @@
 <style>
 /* ── VACATUREN PAGE (vc-) ── */
 .vc-header{background:var(--white);padding:160px 48px 70px}
+.vc-logo{display:block;margin:0 auto 32px;width:180px;height:auto}
+.vc-sub{font-family:var(--serif);font-size:clamp(20px,2.4vw,26px);font-style:italic;font-weight:500;color:var(--charcoal);line-height:1.35}
 .vc-meta{max-width:820px;margin:40px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
 .vc-meta-item{padding:20px 12px;background:var(--warm);border-radius:12px}
 .vc-meta-l{font-family:var(--sans);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:3px;color:var(--forest);margin-bottom:8px}
@@ -35,8 +37,10 @@ html[lang="en"] .vc-nl,html:not([lang="en"]) .vc-en{display:none}
 <!-- HEADER -->
 <section class="vc-header">
   <div class="intro-in">
+    <img class="vc-logo" src="/brand/logo-dark.png" alt="Watdajel" width="600" height="154">
     <div class="stw-tag"><span class="vc-nl">{{ .Params.tag_nl }}</span><span class="vc-en">{{ .Params.tag_en }}</span></div>
-    <h1 class="stw-headline"><span class="vc-nl">{{ .Params.title_nl }}</span><span class="vc-en">{{ .Params.title_en }}</span></h1>
+    <h1 class="stw-headline"><span class="vc-nl">{{ .Params.kicker_nl }}</span><span class="vc-en">{{ .Params.kicker_en }}</span></h1>
+    <p class="vc-sub"><span class="vc-nl">{{ .Params.title_nl }}</span><span class="vc-en">{{ .Params.title_en }}</span></p>
   </div>
   <div class="vc-meta">
     <div class="vc-meta-item">
