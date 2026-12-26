@@ -7,9 +7,8 @@
 
 <!-- HERO -->
 <section class="hero" id="welkom">
-  <video class="hero-video" autoplay muted loop playsinline>
-    <source src="/media/{{ path.Base .Params.hero_video }}" type="video/mp4">
-  </video>
+  <video class="hero-video" id="heroVideo" autoplay muted loop playsinline data-d="/media/{{ path.Base .Params.hero_video }}"{{ with .Params.hero_video_mobile }} data-m="/media/{{ path.Base . }}"{{ end }}></video>
+  <script>(function(){var v=document.getElementById('heroVideo');var u=v.getAttribute('data-d');var m=v.getAttribute('data-m');if(m&&window.matchMedia('(max-width:640px)').matches){u=m}var s=document.createElement('source');s.src=u;s.type='video/mp4';v.appendChild(s);v.load();var p=v.play();if(p&&p.catch)p.catch(function(){})})();</script>
   <div class="hero-ov"></div>
   <div class="hero-c">
     <img class="hero-logo" src="/brand/logo-letters-white.png" alt="Watdajel" width="600" height="154">

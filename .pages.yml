@@ -21,7 +21,11 @@ content:
       - { name: hero_btn_nl, label: "Hero · Button (NL)", type: string }
       - { name: hero_btn_en, label: "Hero · Button (EN)", type: string }
       - name: hero_video
-        label: "Hero · Background video"
+        label: "Hero · Background video (computer)"
+        type: file
+        options: { categories: [video] }
+      - name: hero_video_mobile
+        label: "Hero · Background video (phone)"
         type: file
         options: { categories: [video] }
       # Steenweg block

@@ -6,6 +6,7 @@ hero_sub_en: Steenweg opening March 2027
 hero_btn_nl: Kantoren huren
 hero_btn_en: Rent an office
 hero_video: hero-steenweg-kort2.mp4
+hero_video_mobile: hero-mobiel.mp4
 plan_btn_nl: Informatie
 plan_btn_en: Information
 steenweg_image_1: steenweg-render.webp
