@@ -1,6 +1,8 @@
 ---
 hero_title_nl: Creative & Sustainable Workspaces
 hero_sub_nl: Steenweg opening Maart 2027
+hero_sub_mobile_nl: Steenweg - Opening Maart 2027
+hero_sub_mobile_en: Steenweg - Opening March 2027
 hero_title_en: Creative & Sustainable Workspaces
 hero_sub_en: Steenweg opening March 2027
 hero_btn_nl: Kantoren huren
