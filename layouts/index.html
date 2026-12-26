@@ -38,14 +38,6 @@
   <div class="foto-band">
     <img src="/media/home-foto-zaal.webp" alt="Watdajel Steenweg — ruime zaal met hoge ramen en gerestaureerde bakstenen muur" width="2000" height="1248" loading="lazy">
   </div>
-  <div class="stw-carousel" id="stwCarousel">
-    <img src="/media/{{ path.Base .Params.steenweg_image_1 }}" alt="Steenweg render" class="active">
-    <img src="/media/{{ path.Base .Params.steenweg_image_2 }}" alt="Steenweg zaal" loading="lazy">
-    <div class="stw-dots">
-      <button class="stw-dot active" onclick="stwSlide(0)"></button>
-      <button class="stw-dot" onclick="stwSlide(1)"></button>
-    </div>
-  </div>
   <div class="stw-partners">
     <img src="/media/partner-logos.webp" alt="Partners" loading="lazy">
   </div>
@@ -161,9 +153,6 @@ Object.assign(T.en,{
 });
 
 /* Steenweg carousel */
-var stwIdx=0,stwImgs=document.querySelectorAll("#stwCarousel>img"),stwDots=document.querySelectorAll(".stw-dot");
-function stwSlide(n){stwImgs[stwIdx].classList.remove("active");stwDots[stwIdx].classList.remove("active");stwIdx=n;stwImgs[stwIdx].classList.add("active");stwDots[stwIdx].classList.add("active");}
-setInterval(function(){stwSlide((stwIdx+1)%stwImgs.length)},4000);
 </script>
 </body>
 </html>
