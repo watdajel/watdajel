@@ -15,14 +15,8 @@ steenweg_headline_nl: De Nieuwe Groene en Creatieve Hub Steenweg
 steenweg_headline_en: The New Green and Creative Hub Steenweg
 steenweg_sub_nl: Watdajel opening Maart 2027 – Creative & Sustainable Workspaces
 steenweg_sub_en: Watdajel opening March 2027 – Creative & Sustainable Workspaces
-steenweg_text_nl: In het hart van Utrecht transformeren we een prachtig
-  monumentaal pand aan de Steenweg tot dé nieuwe Groene en Creatieve Hub. Dit
-  iconische gebouw wordt volledig omgetoverd tot een circulaire, duurzame en
-  inspirerende werkplek voor creatieve ondernemers, makers en organisaties.
-steenweg_text_en: In the heart of Utrecht, we are transforming a beautiful
-  monumental building on the Steenweg into the new Green and Creative Hub. This
-  iconic building is being fully converted into a circular, sustainable and
-  inspiring workspace for creative entrepreneurs, makers and organisations.
+steenweg_text_nl: "In het hart van Utrecht transformeren we een prachtig monumentaal pand aan de Steenweg 34/38 tot dé nieuwe Groene en Creatieve Hub. Dit iconische gebouw wordt volledig omgetoverd tot een circulaire, duurzame en inspirerende werkplek met kantoren voor creatieve ondernemers, makers en organisaties."
+steenweg_text_en: "In the heart of Utrecht, we are transforming a beautiful monumental building at Steenweg 34/38 into the new Green and Creative Hub. This iconic building is being fully converted into a circular, sustainable and inspiring workplace with offices for creative entrepreneurs, makers and organisations."
 intro_title_nl: Welkom bij Watdajel Creative & Sustainable Workspaces.
 intro_title_en: Welcome to Watdajel Creative & Sustainable Workspaces.
 intro_sub_nl: Hier geloven we dat de omgeving waarin je werkt, een wereld van verschil maakt.
