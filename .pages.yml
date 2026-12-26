@@ -27,6 +27,8 @@ content:
       # Steenweg block
       - { name: steenweg_headline_nl, label: "Steenweg · Headline (NL)", type: string }
       - { name: steenweg_headline_en, label: "Steenweg · Headline (EN)", type: string }
+      - { name: steenweg_sub_nl, label: "Steenweg · Subtitle (NL)", type: string }
+      - { name: steenweg_sub_en, label: "Steenweg · Subtitle (EN)", type: string }
       - { name: steenweg_text_nl, label: "Steenweg · Text (NL)", type: text }
       - { name: steenweg_text_en, label: "Steenweg · Text (EN)", type: text }
       - { name: plan_btn_nl, label: "Steenweg · Button (NL)", type: string }
