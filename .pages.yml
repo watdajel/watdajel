@@ -16,6 +16,8 @@ content:
       # Hero
       - { name: hero_title_nl, label: "Hero · Title (NL)", type: string }
       - { name: hero_title_en, label: "Hero · Title (EN)", type: string }
+      - { name: hero_sub_nl, label: "Hero · Line under title (NL)", type: string }
+      - { name: hero_sub_en, label: "Hero · Line under title (EN)", type: string }
       - { name: hero_btn_nl, label: "Hero · Button (NL)", type: string }
       - { name: hero_btn_en, label: "Hero · Button (EN)", type: string }
       - name: hero_video

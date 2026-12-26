@@ -12,7 +12,9 @@
   </video>
   <div class="hero-ov"></div>
   <div class="hero-c">
+    <img class="hero-logo" src="/brand/logo-dark.png" alt="Watdajel" width="600" height="154">
     <h1 class="hero-h" data-t="heroTitle">{{ .Params.hero_title_nl }}</h1>
+    <p class="hero-sub" data-t="heroSub">{{ .Params.hero_sub_nl }}</p>
     <div class="hero-btns">
       <a href="/steenweg/" class="btn btn-w" data-t="heroBtn">{{ .Params.hero_btn_nl }}</a>
     </div>
@@ -131,7 +133,7 @@
 {{ partial "script.html" . }}
 <script>
 Object.assign(T.nl,{
-    heroTitle:"{{ .Params.hero_title_nl }}",heroBtn:"{{ .Params.hero_btn_nl }}",
+    heroTitle:"{{ .Params.hero_title_nl }}",heroSub:"{{ .Params.hero_sub_nl }}",heroBtn:"{{ .Params.hero_btn_nl }}",
     planBtn:"{{ .Params.plan_btn_nl }}",stwHeadline:"{{ .Params.steenweg_headline_nl }}",stwText:"{{ .Params.steenweg_text_nl }}",
     introTitle:"{{ .Params.intro_title_nl }}",introSub:"{{ .Params.intro_sub_nl }}",introText:"{{ .Params.intro_text_nl }}",
     aboutTag:"{{ .Params.about_tag_nl }}",aboutLink:"{{ .Params.about_link_nl }}",aboutHeadline:"{{ .Params.about_headline_nl }}",aboutText:"{{ .Params.about_text_nl }}",aboutText2:"{{ .Params.about_text2_nl }}",
@@ -143,7 +145,7 @@ Object.assign(T.nl,{
     cLink:"{{ .Params.card_link_nl }}"
 });
 Object.assign(T.en,{
-    heroTitle:"{{ .Params.hero_title_en }}",heroBtn:"{{ .Params.hero_btn_en }}",
+    heroTitle:"{{ .Params.hero_title_en }}",heroSub:"{{ .Params.hero_sub_en }}",heroBtn:"{{ .Params.hero_btn_en }}",
     planBtn:"{{ .Params.plan_btn_en }}",stwHeadline:"{{ .Params.steenweg_headline_en }}",stwText:"{{ .Params.steenweg_text_en }}",
     introTitle:"{{ .Params.intro_title_en }}",introSub:"{{ .Params.intro_sub_en }}",introText:"{{ .Params.intro_text_en }}",
     aboutTag:"{{ .Params.about_tag_en }}",aboutLink:"{{ .Params.about_link_en }}",aboutHeadline:"{{ .Params.about_headline_en }}",aboutText:"{{ .Params.about_text_en }}",aboutText2:"{{ .Params.about_text2_en }}",
