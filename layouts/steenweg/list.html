@@ -43,6 +43,8 @@
 .sp-cta-t{font-family:var(--serif);font-size:clamp(28px,3.5vw,40px);font-weight:600;color:var(--charcoal);line-height:1.25;letter-spacing:-.02em;margin-bottom:32px}
 .sp-cta-mail{display:block;margin-top:20px;font-family:var(--sans);font-size:14px;font-weight:600;color:var(--g600);text-decoration:none;letter-spacing:.3px;transition:color .25s}
 .sp-cta-mail:hover{color:var(--charcoal)}
+.sp-cta-gevel{max-width:1100px;margin:80px auto 0}
+.sp-cta-gevel img{display:block;width:100%;height:auto;border-radius:12px}
 
 @media(max-width:1024px){
   .sp-work-grid,.sp-floor-grid,.sp-split-grid{grid-template-columns:1fr;gap:40px}
@@ -93,6 +95,9 @@
     <h2 class="sp-cta-t" data-t="spCtaTitle">{{ .Params.cta_title_nl }}</h2>
     <a href="/media/watdajel-steenweg-brochure.pdf" download class="stw-btn" data-t="spCtaBtn">{{ .Params.cta_btn_nl }}</a>
     <a href="mailto:verhuur@watdajel.com" class="sp-cta-mail">verhuur@watdajel.com</a>
+  </div>
+  <div class="sp-cta-gevel">
+    <img src="/media/steenweg-gevel-tekening.webp" alt="Gevel Steenweg, tekening" width="2224" height="1590" loading="lazy">
   </div>
 </section>
 
