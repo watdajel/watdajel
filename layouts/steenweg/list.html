@@ -48,6 +48,7 @@
   <div class="intro-in">
     <div class="stw-tag" data-t="spTag">{{ .Params.tag_nl }}</div>
     <h1 class="stw-headline" data-t="spTitle">{{ .Params.title_nl }}</h1>
+    <p class="stw-sub" data-t="spSub">{{ .Params.sub_nl }}</p>
     <p class="stw-text" data-t="spLead">{{ .Params.lead_nl }}</p>
   </div>
 </section>
@@ -121,7 +122,7 @@
 {{ partial "script.html" . }}
 <script>
 Object.assign(T.nl,{
-  spTag:"{{ .Params.tag_nl }}",spTitle:"{{ .Params.title_nl }}",spLead:"{{ .Params.lead_nl }}",
+  spTag:"{{ .Params.tag_nl }}",spTitle:"{{ .Params.title_nl }}",spSub:"{{ .Params.sub_nl }}",spLead:"{{ .Params.lead_nl }}",
   spWorkTitle:"{{ .Params.work_title_nl }}",spWorkText:"{{ .Params.work_text_nl }}",
   spFloor1Label:"{{ .Params.floor1_label_nl }}",spFloor1Text:"{{ .Params.floor1_text_nl }}",
   spFloor2Label:"{{ .Params.floor2_label_nl }}",spFloor2Text:"{{ .Params.floor2_text_nl }}",
@@ -130,7 +131,7 @@ Object.assign(T.nl,{
   spCloser:"{{ .Params.closer_nl }}",spCtaTitle:"{{ .Params.cta_title_nl }}",spCtaBtn:"{{ .Params.cta_btn_nl }}"
 });
 Object.assign(T.en,{
-  spTag:"{{ .Params.tag_en }}",spTitle:"{{ .Params.title_en }}",spLead:"{{ .Params.lead_en }}",
+  spTag:"{{ .Params.tag_en }}",spTitle:"{{ .Params.title_en }}",spSub:"{{ .Params.sub_en }}",spLead:"{{ .Params.lead_en }}",
   spWorkTitle:"{{ .Params.work_title_en }}",spWorkText:"{{ .Params.work_text_en }}",
   spFloor1Label:"{{ .Params.floor1_label_en }}",spFloor1Text:"{{ .Params.floor1_text_en }}",
   spFloor2Label:"{{ .Params.floor2_label_en }}",spFloor2Text:"{{ .Params.floor2_text_en }}",
