@@ -11,7 +11,9 @@
 .sp-header-text{text-align:left}
 .sp-header-plan img{display:block;width:100%;max-width:520px;height:auto;margin:0 auto}
 @media(max-width:900px){.sp-header-grid{grid-template-columns:1fr;gap:40px}}
-.sp-kicker{font-family:var(--sans);font-style:normal;font-weight:500;font-size:clamp(24px,2.8vw,34px);color:var(--charcoal);line-height:1.2;letter-spacing:-.01em;margin:-4px 0 18px}
+.sp-kicker{font-family:var(--sans);font-style:normal;font-weight:500;font-size:clamp(14px,1.3vw,16px);color:var(--g600);color:#4a4a4a;line-height:1.3;letter-spacing:.02em;margin:-4px 0 16px}
+.sp-figure{display:block;width:56px;height:auto;margin:0 0 22px}
+.sp-view-btn{margin-top:28px}
 
 .sp-photo{width:100%;padding-bottom:120px;background:var(--white)}
 .sp-photo-box{width:100%;aspect-ratio:16/9;overflow:hidden}
@@ -53,10 +55,12 @@
 <section class="sp-header">
   <div class="sp-header-grid">
     <div class="sp-header-text">
+      <img class="sp-figure" src="/brand/logo-figuur-hd.png" alt="Watdajel" width="361" height="480">
       <h1 class="stw-headline" data-t="spTitle">{{ .Params.title_nl }}</h1>
       <p class="sp-kicker" data-t="spWorkTitle">{{ .Params.work_title_nl }}</p>
       <p class="stw-sub" data-t="spSub">{{ .Params.sub_nl }}</p>
       <p class="stw-text" data-t="spLead">{{ .Params.lead_nl }}</p>
+      <a href="mailto:verhuur@watdajel.com?subject=Bezichtiging%20Steenweg" class="stw-btn sp-view-btn" data-t="spViewBtn">Bezichtigen</a>
     </div>
     <div class="sp-header-plan">
       <img src="/media/steenweg-plattegrond.webp" alt="Plattegrond Steenweg met oppervlaktes per ruimte" width="1014" height="1282" loading="lazy">
@@ -138,7 +142,7 @@ Object.assign(T.nl,{
   spFloor2Label:"{{ .Params.floor2_label_nl }}",spFloor2Text:"{{ .Params.floor2_text_nl }}",
   spWhoTitle:"{{ .Params.who_title_nl }}",spWhoText:"{{ .Params.who_text_nl }}",
   spGreenTitle:"{{ .Params.green_title_nl }}",spGreenText:"{{ .Params.green_text_nl }}",
-  spCloser:"{{ .Params.closer_nl }}",spCtaTitle:"{{ .Params.cta_title_nl }}",spCtaBtn:"{{ .Params.cta_btn_nl }}"
+  spCloser:"{{ .Params.closer_nl }}",spCtaTitle:"{{ .Params.cta_title_nl }}",spCtaBtn:"{{ .Params.cta_btn_nl }}",spViewBtn:"Bezichtigen"
 });
 Object.assign(T.en,{
   spTag:"{{ .Params.tag_en }}",spTitle:"{{ .Params.title_en }}",spSub:"{{ .Params.sub_en }}",spLead:"{{ .Params.lead_en }}",
@@ -147,7 +151,7 @@ Object.assign(T.en,{
   spFloor2Label:"{{ .Params.floor2_label_en }}",spFloor2Text:"{{ .Params.floor2_text_en }}",
   spWhoTitle:"{{ .Params.who_title_en }}",spWhoText:"{{ .Params.who_text_en }}",
   spGreenTitle:"{{ .Params.green_title_en }}",spGreenText:"{{ .Params.green_text_en }}",
-  spCloser:"{{ .Params.closer_en }}",spCtaTitle:"{{ .Params.cta_title_en }}",spCtaBtn:"{{ .Params.cta_btn_en }}"
+  spCloser:"{{ .Params.closer_en }}",spCtaTitle:"{{ .Params.cta_title_en }}",spCtaBtn:"{{ .Params.cta_btn_en }}",spViewBtn:"Book a viewing"
 });
 </script>
 </body>
