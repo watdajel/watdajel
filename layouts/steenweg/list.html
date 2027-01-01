@@ -7,6 +7,10 @@
 /* ── STEENWEG PAGE (sp-) ── */
 .sp-header{background:var(--white);padding:160px 48px 110px}
 .sp-header .stw-headline{color:var(--forest)}
+.sp-header-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.sp-header-text{text-align:left}
+.sp-header-plan img{display:block;width:100%;max-width:520px;height:auto;margin:0 auto}
+@media(max-width:900px){.sp-header-grid{grid-template-columns:1fr;gap:40px}}
 .sp-kicker{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,2.4vw,28px);color:var(--charcoal);line-height:1.25;margin:-8px 0 16px}
 
 .sp-photo{width:100%;padding-bottom:120px;background:var(--white)}
@@ -47,11 +51,16 @@
 
 <!-- HEADER -->
 <section class="sp-header">
-  <div class="intro-in">
-    <h1 class="stw-headline" data-t="spTitle">{{ .Params.title_nl }}</h1>
-    <p class="sp-kicker" data-t="spWorkTitle">{{ .Params.work_title_nl }}</p>
-    <p class="stw-sub" data-t="spSub">{{ .Params.sub_nl }}</p>
-    <p class="stw-text" data-t="spLead">{{ .Params.lead_nl }}</p>
+  <div class="sp-header-grid">
+    <div class="sp-header-text">
+      <h1 class="stw-headline" data-t="spTitle">{{ .Params.title_nl }}</h1>
+      <p class="sp-kicker" data-t="spWorkTitle">{{ .Params.work_title_nl }}</p>
+      <p class="stw-sub" data-t="spSub">{{ .Params.sub_nl }}</p>
+      <p class="stw-text" data-t="spLead">{{ .Params.lead_nl }}</p>
+    </div>
+    <div class="sp-header-plan">
+      <img src="/media/steenweg-plattegrond.webp" alt="Plattegrond Steenweg met oppervlaktes per ruimte" width="1014" height="1282" loading="lazy">
+    </div>
   </div>
 </section>
 
