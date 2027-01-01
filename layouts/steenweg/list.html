@@ -6,6 +6,8 @@
 <style>
 /* ── STEENWEG PAGE (sp-) ── */
 .sp-header{background:var(--white);padding:160px 48px 110px}
+.sp-header .stw-headline{color:var(--forest)}
+.sp-kicker{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,2.4vw,28px);color:var(--charcoal);line-height:1.25;margin:-8px 0 16px}
 
 .sp-photo{width:100%;padding-bottom:120px;background:var(--white)}
 .sp-photo-box{width:100%;aspect-ratio:16/9;overflow:hidden}
@@ -46,8 +48,8 @@
 <!-- HEADER -->
 <section class="sp-header">
   <div class="intro-in">
-    <div class="stw-tag" data-t="spTag">{{ .Params.tag_nl }}</div>
     <h1 class="stw-headline" data-t="spTitle">{{ .Params.title_nl }}</h1>
+    <p class="sp-kicker" data-t="spWorkTitle">{{ .Params.work_title_nl }}</p>
     <p class="stw-sub" data-t="spSub">{{ .Params.sub_nl }}</p>
     <p class="stw-text" data-t="spLead">{{ .Params.lead_nl }}</p>
   </div>
@@ -67,7 +69,6 @@
 <section class="sp-work">
   <div class="sp-work-grid">
     <div>
-      <h2 class="stw-headline" data-t="spWorkTitle">{{ .Params.work_title_nl }}</h2>
       <p class="stw-text" data-t="spWorkText">{{ .Params.work_text_nl }}</p>
     </div>
     <div class="stw-photo">
