@@ -14,6 +14,7 @@
 .sp-kicker{font-family:var(--sans);font-style:normal;font-weight:500;font-size:clamp(16px,1.6vw,20px);color:#4a4a4a;line-height:1.3;letter-spacing:.02em;margin:-4px 0 16px}
 .sp-figure{display:block;width:56px;height:auto;margin:0 0 22px}
 .sp-view-btn{margin-top:28px}
+.sp-plan2{padding-top:0}
 .sp-plan-cap{text-align:center;font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.04em;color:#4a4a4a;margin:14px 0 0}
 
 .sp-photo{width:100%;padding-bottom:120px;background:var(--white)}
@@ -66,6 +67,19 @@
     <div class="sp-header-plan">
       <img src="/media/steenweg-plattegrond.webp" alt="Plattegrond Steenweg met oppervlaktes per ruimte" width="836" height="1211" loading="lazy">
       <p class="sp-plan-cap" data-t="spPlanCap">Eerste verdieping</p>
+    </div>
+  </div>
+</section>
+
+<!-- TWEEDE VERDIEPING -->
+<section class="sp-header sp-plan2">
+  <div class="sp-header-grid">
+    <div class="sp-header-text">
+      <p class="stw-text" data-t="spPlan2Text">Deze kantoren, werkplekken en ruimtes voor ontmoeting en bijeenkomsten zijn per direct beschikbaar. Het zijn twee verdiepingen vol, volledig ingericht met alle faciliteiten, zoals een keuken, vergaderruimtes, chill areas, rustige areas en creatieve expo areas. Zoals je ziet zijn er verschillende ruimtes, van kleinere ruimtes voor solo-ondernemers en kleine projecten tot ruimtes voor organisaties.</p>
+    </div>
+    <div class="sp-header-plan">
+      <img src="/media/steenweg-plattegrond-2.webp" alt="Plattegrond tweede verdieping Steenweg met oppervlaktes per ruimte" width="1081" height="1458" loading="lazy">
+      <p class="sp-plan-cap" data-t="spPlan2Cap">2e verdieping</p>
     </div>
   </div>
 </section>
@@ -144,7 +158,7 @@ Object.assign(T.nl,{
   spFloor2Label:"{{ .Params.floor2_label_nl }}",spFloor2Text:"{{ .Params.floor2_text_nl }}",
   spWhoTitle:"{{ .Params.who_title_nl }}",spWhoText:"{{ .Params.who_text_nl }}",
   spGreenTitle:"{{ .Params.green_title_nl }}",spGreenText:"{{ .Params.green_text_nl }}",
-  spCloser:"{{ .Params.closer_nl }}",spCtaTitle:"{{ .Params.cta_title_nl }}",spCtaBtn:"{{ .Params.cta_btn_nl }}",spViewBtn:"Bezichtigen",spPlanCap:"Eerste verdieping"
+  spCloser:"{{ .Params.closer_nl }}",spCtaTitle:"{{ .Params.cta_title_nl }}",spCtaBtn:"{{ .Params.cta_btn_nl }}",spViewBtn:"Bezichtigen",spPlanCap:"Eerste verdieping",spPlan2Cap:"2e verdieping",spPlan2Text:"Deze kantoren, werkplekken en ruimtes voor ontmoeting en bijeenkomsten zijn per direct beschikbaar. Het zijn twee verdiepingen vol, volledig ingericht met alle faciliteiten, zoals een keuken, vergaderruimtes, chill areas, rustige areas en creatieve expo areas. Zoals je ziet zijn er verschillende ruimtes, van kleinere ruimtes voor solo-ondernemers en kleine projecten tot ruimtes voor organisaties."
 });
 Object.assign(T.en,{
   spTag:"{{ .Params.tag_en }}",spTitle:"{{ .Params.title_en }}",spSub:"{{ .Params.sub_en }}",spLead:"{{ .Params.lead_en }}",
@@ -153,7 +167,7 @@ Object.assign(T.en,{
   spFloor2Label:"{{ .Params.floor2_label_en }}",spFloor2Text:"{{ .Params.floor2_text_en }}",
   spWhoTitle:"{{ .Params.who_title_en }}",spWhoText:"{{ .Params.who_text_en }}",
   spGreenTitle:"{{ .Params.green_title_en }}",spGreenText:"{{ .Params.green_text_en }}",
-  spCloser:"{{ .Params.closer_en }}",spCtaTitle:"{{ .Params.cta_title_en }}",spCtaBtn:"{{ .Params.cta_btn_en }}",spViewBtn:"Book a viewing",spPlanCap:"First floor"
+  spCloser:"{{ .Params.closer_en }}",spCtaTitle:"{{ .Params.cta_title_en }}",spCtaBtn:"{{ .Params.cta_btn_en }}",spViewBtn:"Book a viewing",spPlanCap:"First floor",spPlan2Cap:"2nd floor",spPlan2Text:"These offices, workspaces and spaces for meetings and gatherings are available immediately. They span two fully furnished floors with all facilities, such as a kitchen, meeting rooms, chill areas, quiet areas and creative expo areas. As you can see, there are different spaces, from smaller rooms for solo entrepreneurs and small projects to spaces for organisations."
 });
 </script>
 </body>
