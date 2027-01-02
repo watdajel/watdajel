@@ -52,6 +52,7 @@
 .sp-cta-mail:hover{color:var(--charcoal)}
 .sp-cta-gevel{max-width:780px;margin:72px auto 0}
 .sp-cta-gevel img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.sp-outro{max-width:680px;margin:56px auto 0;font-family:var(--sans);font-size:17px;line-height:1.8;color:var(--g600);text-align:center}
 
 @media(max-width:1024px){
   .sp-work-grid,.sp-floor-grid,.sp-split-grid{grid-template-columns:1fr;gap:40px}
@@ -117,6 +118,7 @@
   <div class="sp-cta-gevel">
     <img src="/media/steenweg-gevel-tekening.webp" alt="Gevel Steenweg, tekening" width="2224" height="1590" loading="lazy">
   </div>
+  <p class="sp-outro" data-t="spOutro">Watdajel is de perfecte ruimte voor iedereen die een Creative &amp; Sustainable werkplek zoekt. In deze circulaire hub – in het hart van Utrecht – stappen ondernemers en organisaties een ervaring binnen die ze inspiratie en creativiteit oplevert. Of ze nu komen om te focussen of anderen te ontmoeten, in onze workspaces kan het allemaal.</p>
 </section>
 
 {{ partial "footer.html" . }}
@@ -130,7 +132,7 @@ Object.assign(T.nl,{
   spFloor2Label:"{{ .Params.floor2_label_nl }}",spFloor2Text:"{{ .Params.floor2_text_nl }}",
   spWhoTitle:"{{ .Params.who_title_nl }}",spWhoText:"{{ .Params.who_text_nl }}",
   spGreenTitle:"{{ .Params.green_title_nl }}",spGreenText:"{{ .Params.green_text_nl }}",
-  spCloser:"{{ .Params.closer_nl }}",spCtaTitle:"{{ .Params.cta_title_nl }}",spCtaBtn:"{{ .Params.cta_btn_nl }}",spViewBtn:"Bezichtigen",spPlanCap:"Eerste verdieping",spPlan2Cap:"2e verdieping",spPlan2Title:"Steenweg 34 - Utrecht 1e en 2e verdieping",spAmTitle:"Basisvoorzieningen – Watdajel Steenweg",spAm0:"High-speed internet (glasvezel)",spAm1:"Onbepaalde contracten (flexibel opzegbaar)",spAm2:"Vergaderruimtes (verschillende groottes)",spAm3:"Gemeenschappelijke ruimtes",spAm4:"Nieuwe keukens",spAm5:"Nieuwe toiletten",spAm6:"Duurzame installaties",spAm7:"Beste isolatie (energielabel A+++ / AAA of hoger)",spAm8:"Airco / klimaatbeheersing",spAm9:"Terras",spAm10:"Balkon",spAm11:"Community-activiteiten"
+  spCloser:"{{ .Params.closer_nl }}",spCtaTitle:"{{ .Params.cta_title_nl }}",spCtaBtn:"{{ .Params.cta_btn_nl }}",spViewBtn:"Bezichtigen",spPlanCap:"Eerste verdieping",spPlan2Cap:"2e verdieping",spPlan2Title:"Steenweg 34 - Utrecht 1e en 2e verdieping",spOutro:"Watdajel is de perfecte ruimte voor iedereen die een Creative & Sustainable werkplek zoekt. In deze circulaire hub – in het hart van Utrecht – stappen ondernemers en organisaties een ervaring binnen die ze inspiratie en creativiteit oplevert. Of ze nu komen om te focussen of anderen te ontmoeten, in onze workspaces kan het allemaal.",spAmTitle:"Basisvoorzieningen – Watdajel Steenweg",spAm0:"High-speed internet (glasvezel)",spAm1:"Onbepaalde contracten (flexibel opzegbaar)",spAm2:"Vergaderruimtes (verschillende groottes)",spAm3:"Gemeenschappelijke ruimtes",spAm4:"Nieuwe keukens",spAm5:"Nieuwe toiletten",spAm6:"Duurzame installaties",spAm7:"Beste isolatie (energielabel A+++ / AAA of hoger)",spAm8:"Airco / klimaatbeheersing",spAm9:"Terras",spAm10:"Balkon",spAm11:"Community-activiteiten"
 });
 Object.assign(T.en,{
   spTag:"{{ .Params.tag_en }}",spTitle:"{{ .Params.title_en }}",spSub:"{{ .Params.sub_en }}",spLead:"{{ .Params.lead_en }}",
@@ -139,7 +141,7 @@ Object.assign(T.en,{
   spFloor2Label:"{{ .Params.floor2_label_en }}",spFloor2Text:"{{ .Params.floor2_text_en }}",
   spWhoTitle:"{{ .Params.who_title_en }}",spWhoText:"{{ .Params.who_text_en }}",
   spGreenTitle:"{{ .Params.green_title_en }}",spGreenText:"{{ .Params.green_text_en }}",
-  spCloser:"{{ .Params.closer_en }}",spCtaTitle:"{{ .Params.cta_title_en }}",spCtaBtn:"{{ .Params.cta_btn_en }}",spViewBtn:"Book a viewing",spPlanCap:"First floor",spPlan2Cap:"2nd floor",spPlan2Title:"Steenweg 34 - Utrecht, 1st and 2nd floor",spAmTitle:"Basic amenities – Watdajel Steenweg",spAm0:"High-speed internet (fibre)",spAm1:"Open-ended contracts (flexible notice)",spAm2:"Meeting rooms (various sizes)",spAm3:"Shared spaces",spAm4:"New kitchens",spAm5:"New toilets",spAm6:"Sustainable installations",spAm7:"Best insulation (energy label A+++ / AAA or higher)",spAm8:"Air conditioning / climate control",spAm9:"Terrace",spAm10:"Balcony",spAm11:"Community activities"
+  spCloser:"{{ .Params.closer_en }}",spCtaTitle:"{{ .Params.cta_title_en }}",spCtaBtn:"{{ .Params.cta_btn_en }}",spViewBtn:"Book a viewing",spPlanCap:"First floor",spPlan2Cap:"2nd floor",spPlan2Title:"Steenweg 34 - Utrecht, 1st and 2nd floor",spOutro:"Watdajel is the perfect space for anyone looking for a Creative & Sustainable workspace. In this circular hub – in the heart of Utrecht – entrepreneurs and organisations step into an experience that brings them inspiration and creativity. Whether they come to focus or to meet others, in our workspaces it is all possible.",spAmTitle:"Basic amenities – Watdajel Steenweg",spAm0:"High-speed internet (fibre)",spAm1:"Open-ended contracts (flexible notice)",spAm2:"Meeting rooms (various sizes)",spAm3:"Shared spaces",spAm4:"New kitchens",spAm5:"New toilets",spAm6:"Sustainable installations",spAm7:"Best insulation (energy label A+++ / AAA or higher)",spAm8:"Air conditioning / climate control",spAm9:"Terrace",spAm10:"Balcony",spAm11:"Community activities"
 });
 </script>
 </body>
