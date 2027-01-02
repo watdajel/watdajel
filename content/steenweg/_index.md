@@ -42,6 +42,6 @@ closer_nl: "Steenweg, Utrecht. Een groene hub in een oud huis."
 closer_en: "Steenweg, Utrecht. A green hub in an old house."
 cta_title_nl: "Kom jij experimenteren, ontwikkelen en ondernemen? We ontmoeten je graag."
 cta_title_en: "Ready to experiment, develop and build your business? We'd love to meet you."
-cta_btn_nl: "Download de brochure"
-cta_btn_en: "Download the brochure"
+cta_btn_nl: "Bezichtigingen inplannen"
+cta_btn_en: "Schedule a viewing"
 ---
