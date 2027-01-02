@@ -40,8 +40,8 @@ green_text_en: "The building remains a monument. We build circularly: reuse what
 # ─── CTA ───
 closer_nl: "Steenweg, Utrecht. Een groene hub in een oud huis."
 closer_en: "Steenweg, Utrecht. A green hub in an old house."
-cta_title_nl: "Kom jij experimenteren, ontwikkelen en ondernemen? We ontmoeten je graag."
-cta_title_en: "Ready to experiment, develop and build your business? We'd love to meet you."
+cta_title_nl: "De perfecte ruimte voor iedereen die een toffe sustainable werkplek zoekt"
+cta_title_en: "The perfect space for anyone looking for a cool sustainable workspace"
 cta_btn_nl: "Bezichtigingen inplannen"
 cta_btn_en: "Schedule a viewing"
 ---
