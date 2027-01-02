@@ -15,6 +15,11 @@
 .sp-figure{display:block;width:56px;height:auto;margin:0 0 22px}
 .sp-view-btn{margin-top:28px}
 .sp-plan2{padding-top:0}
+.sp-am-title{font-family:var(--sans);font-size:17px;font-weight:600;color:var(--charcoal);margin:0 0 16px}
+.sp-am-list{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
+.sp-am-list li{position:relative;padding:0 0 10px 22px;break-inside:avoid;font-family:var(--sans);font-size:15.5px;line-height:1.5;color:var(--g600)}
+.sp-am-list li:before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--forest)}
+@media(max-width:640px){.sp-am-list{columns:1}}
 .sp-plan2 .sp-plan2-title{font-size:clamp(26px,3vw,38px)}
 .sp-plan-cap{text-align:center;font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.04em;color:#4a4a4a;margin:14px 0 0}
 
@@ -78,7 +83,21 @@
   <div class="sp-header-grid">
     <div class="sp-header-text">
       <h2 class="stw-headline sp-plan2-title" data-t="spPlan2Title">Steenweg 34 - Utrecht 1e en 2e verdieping</h2>
-      <p class="stw-text" data-t="spPlan2Text">Deze kantoren, werkplekken en ruimtes voor ontmoeting en bijeenkomsten zijn per direct beschikbaar. Het zijn twee verdiepingen vol, volledig ingericht met alle faciliteiten, zoals een keuken, vergaderruimtes, chill areas, rustige areas en creatieve expo areas. Zoals je ziet zijn er verschillende ruimtes, van kleinere ruimtes voor solo-ondernemers en kleine projecten tot ruimtes voor organisaties.</p>
+      <h3 class="sp-am-title" data-t="spAmTitle">Basisvoorzieningen – Watdajel Steenweg</h3>
+      <ul class="sp-am-list">
+        <li data-t="spAm0">High-speed internet (glasvezel)</li>
+        <li data-t="spAm1">Onbepaalde contracten (flexibel opzegbaar)</li>
+        <li data-t="spAm2">Vergaderruimtes (verschillende groottes)</li>
+        <li data-t="spAm3">Gemeenschappelijke ruimtes</li>
+        <li data-t="spAm4">Nieuwe keukens</li>
+        <li data-t="spAm5">Nieuwe toiletten</li>
+        <li data-t="spAm6">Duurzame installaties</li>
+        <li data-t="spAm7">Beste isolatie (energielabel A+++ / AAA of hoger)</li>
+        <li data-t="spAm8">Airco / klimaatbeheersing</li>
+        <li data-t="spAm9">Terras</li>
+        <li data-t="spAm10">Balkon</li>
+        <li data-t="spAm11">Community-activiteiten</li>
+      </ul>
     </div>
     <div class="sp-header-plan">
       <img src="/media/steenweg-plattegrond-2.webp" alt="Plattegrond tweede verdieping Steenweg met oppervlaktes per ruimte" width="1081" height="1458" loading="lazy">
@@ -111,7 +130,7 @@ Object.assign(T.nl,{
   spFloor2Label:"{{ .Params.floor2_label_nl }}",spFloor2Text:"{{ .Params.floor2_text_nl }}",
   spWhoTitle:"{{ .Params.who_title_nl }}",spWhoText:"{{ .Params.who_text_nl }}",
   spGreenTitle:"{{ .Params.green_title_nl }}",spGreenText:"{{ .Params.green_text_nl }}",
-  spCloser:"{{ .Params.closer_nl }}",spCtaTitle:"{{ .Params.cta_title_nl }}",spCtaBtn:"{{ .Params.cta_btn_nl }}",spViewBtn:"Bezichtigen",spPlanCap:"Eerste verdieping",spPlan2Cap:"2e verdieping",spPlan2Title:"Steenweg 34 - Utrecht 1e en 2e verdieping",spPlan2Text:"Deze kantoren, werkplekken en ruimtes voor ontmoeting en bijeenkomsten zijn per direct beschikbaar. Het zijn twee verdiepingen vol, volledig ingericht met alle faciliteiten, zoals een keuken, vergaderruimtes, chill areas, rustige areas en creatieve expo areas. Zoals je ziet zijn er verschillende ruimtes, van kleinere ruimtes voor solo-ondernemers en kleine projecten tot ruimtes voor organisaties."
+  spCloser:"{{ .Params.closer_nl }}",spCtaTitle:"{{ .Params.cta_title_nl }}",spCtaBtn:"{{ .Params.cta_btn_nl }}",spViewBtn:"Bezichtigen",spPlanCap:"Eerste verdieping",spPlan2Cap:"2e verdieping",spPlan2Title:"Steenweg 34 - Utrecht 1e en 2e verdieping",spAmTitle:"Basisvoorzieningen – Watdajel Steenweg",spAm0:"High-speed internet (glasvezel)",spAm1:"Onbepaalde contracten (flexibel opzegbaar)",spAm2:"Vergaderruimtes (verschillende groottes)",spAm3:"Gemeenschappelijke ruimtes",spAm4:"Nieuwe keukens",spAm5:"Nieuwe toiletten",spAm6:"Duurzame installaties",spAm7:"Beste isolatie (energielabel A+++ / AAA of hoger)",spAm8:"Airco / klimaatbeheersing",spAm9:"Terras",spAm10:"Balkon",spAm11:"Community-activiteiten"
 });
 Object.assign(T.en,{
   spTag:"{{ .Params.tag_en }}",spTitle:"{{ .Params.title_en }}",spSub:"{{ .Params.sub_en }}",spLead:"{{ .Params.lead_en }}",
@@ -120,7 +139,7 @@ Object.assign(T.en,{
   spFloor2Label:"{{ .Params.floor2_label_en }}",spFloor2Text:"{{ .Params.floor2_text_en }}",
   spWhoTitle:"{{ .Params.who_title_en }}",spWhoText:"{{ .Params.who_text_en }}",
   spGreenTitle:"{{ .Params.green_title_en }}",spGreenText:"{{ .Params.green_text_en }}",
-  spCloser:"{{ .Params.closer_en }}",spCtaTitle:"{{ .Params.cta_title_en }}",spCtaBtn:"{{ .Params.cta_btn_en }}",spViewBtn:"Book a viewing",spPlanCap:"First floor",spPlan2Cap:"2nd floor",spPlan2Title:"Steenweg 34 - Utrecht, 1st and 2nd floor",spPlan2Text:"These offices, workspaces and spaces for meetings and gatherings are available immediately. They span two fully furnished floors with all facilities, such as a kitchen, meeting rooms, chill areas, quiet areas and creative expo areas. As you can see, there are different spaces, from smaller rooms for solo entrepreneurs and small projects to spaces for organisations."
+  spCloser:"{{ .Params.closer_en }}",spCtaTitle:"{{ .Params.cta_title_en }}",spCtaBtn:"{{ .Params.cta_btn_en }}",spViewBtn:"Book a viewing",spPlanCap:"First floor",spPlan2Cap:"2nd floor",spPlan2Title:"Steenweg 34 - Utrecht, 1st and 2nd floor",spAmTitle:"Basic amenities – Watdajel Steenweg",spAm0:"High-speed internet (fibre)",spAm1:"Open-ended contracts (flexible notice)",spAm2:"Meeting rooms (various sizes)",spAm3:"Shared spaces",spAm4:"New kitchens",spAm5:"New toilets",spAm6:"Sustainable installations",spAm7:"Best insulation (energy label A+++ / AAA or higher)",spAm8:"Air conditioning / climate control",spAm9:"Terrace",spAm10:"Balcony",spAm11:"Community activities"
 });
 </script>
 </body>
