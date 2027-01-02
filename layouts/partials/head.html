@@ -3,12 +3,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{{ .title }}</title>
 <meta name="description" content="{{ .description }}">
+<link rel="canonical" href="{{ .ctx.Permalink }}">
 <meta property="og:title" content="{{ .title }}">
-<meta property="og:description" content="{{ .ogDescription }}">
+<meta property="og:description" content="{{ .description }}">
 <meta property="og:type" content="website">
-<meta property="og:url" content="{{ .ctx.Site.BaseURL }}">
-<meta property="og:image" content="{{ .ctx.Site.BaseURL }}media/render-aerial.webp">
+<meta property="og:site_name" content="Watdajel Workspaces">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:url" content="{{ .ctx.Permalink }}">
+<meta property="og:image" content="{{ .ctx.Site.BaseURL }}media/{{ .ogImage | default "render-aerial.webp" }}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ .title }}">
+<meta name="twitter:description" content="{{ .description }}">
+{{ $site := .ctx.Site.BaseURL }}
+{{ $ld := dict "@context" "https://schema.org" "@graph" (slice
+  (dict "@type" "WebSite" "@id" (printf "%s#website" $site) "url" $site "name" "Watdajel Workspaces" "inLanguage" "nl-NL" "publisher" (dict "@id" (printf "%s#organisation" $site)))
+  (dict "@type" "LocalBusiness" "@id" (printf "%s#organisation" $site) "name" "Watdajel Workspaces" "alternateName" "Watdajel Creative & Sustainable Workspaces" "url" $site "logo" (printf "%sicon-512.png" $site) "image" (printf "%smedia/render-aerial.webp" $site) "description" "Duurzame en creatieve kantoren, werkplekken, vergaderruimtes en ruimtes voor bijeenkomsten in het hart van Utrecht, in een monumentaal pand aan de Steenweg 34 met de ingang aan de Donkerstraat 9." "email" "verhuur@watdajel.com" "telephone" "+31647397400" "address" (dict "@type" "PostalAddress" "streetAddress" "Donkerstraat 9" "postalCode" "3511 KB" "addressLocality" "Utrecht" "addressCountry" "NL") "areaServed" "Utrecht" "sameAs" (slice "https://www.instagram.com/watdajel_creative_spaces/" "https://linkedin.com/company/watdajel") "hasOfferCatalog" (dict "@type" "OfferCatalog" "name" "Kantoren, werkplekken en ruimtes te huur in Utrecht" "itemListElement" (slice
+    (dict "@type" "Offer" "itemOffered" (dict "@type" "Service" "name" "Kantoorruimte huren in Utrecht"))
+    (dict "@type" "Offer" "itemOffered" (dict "@type" "Service" "name" "Werkplekken huren in Utrecht"))
+    (dict "@type" "Offer" "itemOffered" (dict "@type" "Service" "name" "Vergaderruimtes huren in Utrecht"))
+    (dict "@type" "Offer" "itemOffered" (dict "@type" "Service" "name" "Ruimtes voor bijeenkomsten en evenementen in Utrecht")))))
+) }}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
