@@ -8,8 +8,8 @@ title_nl: "Kantoren & Werkplekken Beschikbaar"
 title_en: "Offices & Workspaces Available"
 sub_nl: "Locatie: Steenweg 34 / 38 - Utrecht. Plan een bezichtiging of vraag meer informatie naar verhuur@watdajel.com / 0647397400"
 sub_en: "Location: Steenweg 34 / 38 - Utrecht. Plan a viewing or ask for more information: verhuur@watdajel.com / 0647397400"
-lead_nl: "In het hart van Utrecht krijgt een monumentaal pand een tweede leven. Aan de Steenweg bouwen we een circulaire, duurzame werkplek voor makers, creatieve ondernemers en organisaties. Geen anoniem kantoor, maar een gebouw met karakter: balken in het zicht, lichte zalen en ruimtes die meebewegen met je werk. Steenweg 34 / Donkerstraat 9."
-lead_en: "In the heart of Utrecht, a monumental building is getting a second life. On the Steenweg we are building a circular, sustainable workplace for makers, creative entrepreneurs and organisations. Not an anonymous office, but a building with character: exposed beams, bright halls and spaces that move with your work. Steenweg 34 / Donkerstraat 9."
+lead_nl: "Het nieuwe monumentale gebouw aan de Steenweg 34 heeft de ingang in de zijstraat, Donkerstraat 9. Het pand telt twee verdiepingen. Zoals je op de plattegrond van de eerste verdieping ziet, zijn er verschillende ruimtes beschikbaar, waaronder ruimtes met een terras, vergader- en bijeenkomstruimtes en een dakterras."
+lead_en: "The new monumental building at Steenweg 34 has its entrance on the side street, Donkerstraat 9. The building has two floors. As you can see on the floor plan of the first floor, various spaces are available, including spaces with a terrace, meeting and event spaces, and a roof terrace."
 
 # ─── WORK ───
 work_title_nl: "Werken, maken, samenkomen"
